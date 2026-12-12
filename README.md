@@ -18,3 +18,5 @@ python test.py --ckpt runs/exp/best.pt --split val --out preds.csv
 
 ## AI session
 Link: https://chatgpt.com/share/6b1cd5ff-5a50-83ee-98ce-c22f56b10a56
+
+Export: [`assesment_chat.json`](assesment_chat.json)
